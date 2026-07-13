@@ -1,0 +1,32 @@
+@reference "tailwindcss";
+@reference "./theme.css";
+
+/* ── Typography ────────────────────────────────────────────── */
+
+@utility text-h1 {
+	@apply text-2xl font-bold text-slate-900;
+}
+
+@utility text-h2 {
+	@apply text-xl font-bold text-slate-900;
+}
+
+@utility text-h3 {
+	@apply text-base font-bold text-slate-800;
+}
+
+@utility text-body {
+	@apply text-sm text-slate-700;
+}
+
+@utility text-body-muted {
+	@apply text-sm text-slate-500;
+}
+
+@utility text-caption {
+	@apply text-xs text-slate-500;
+}
+
+@utility text-caption-muted {
+	@apply text-xs text-slate-400;
+}

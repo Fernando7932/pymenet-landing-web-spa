@@ -1,0 +1,38 @@
+@reference "tailwindcss";
+@reference "./theme.css";
+
+/* ── MenuButton ─────────────────────────────────────────────── */
+
+@utility menu-button {
+	@apply flex items-center gap-2.5 w-full py-2.5 px-4 border-none rounded-lg bg-transparent text-gray-600 text-sm font-medium cursor-pointer text-left;
+
+	&:hover {
+		@apply bg-primary-light text-primary;
+	}
+}
+
+@utility menu-button-active {
+	@apply bg-primary text-white shadow-md;
+
+	&:hover {
+		@apply bg-primary-dark text-white;
+	}
+}
+
+@utility menu-button-icon {
+	@apply flex items-center justify-center text-lg shrink-0;
+}
+
+@utility menu-button-label {
+	@apply overflow-hidden text-ellipsis;
+}
+
+/* ── Form Atoms ─────────────────────────────────────────────── */
+
+@utility form-label {
+	@apply block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5;
+}
+
+@utility form-textarea {
+	@apply w-full px-3 py-2 border border-slate-300 rounded-lg text-sm text-slate-800 bg-white focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary resize-none;
+}

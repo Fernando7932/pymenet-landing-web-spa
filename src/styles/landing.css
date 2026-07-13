@@ -1,0 +1,314 @@
+@reference "tailwindcss";
+@reference "./theme.css";
+
+/* ══════════════════════════════════════════════
+   LANDING – Navbar
+══════════════════════════════════════════════ */
+
+@utility landing-navbar {
+	@apply fixed top-0 left-0 right-0 h-16 bg-white/95 backdrop-blur-sm border-b border-slate-100 z-50 shadow-sm;
+}
+
+@utility landing-navbar-inner {
+	@apply flex items-center justify-between h-full px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto;
+}
+
+@utility landing-navbar-logo {
+	@apply text-2xl text-primary;
+}
+
+@utility landing-navbar-links {
+	@apply hidden md:flex items-center gap-6;
+}
+
+@utility landing-nav-link {
+	@apply text-sm font-medium text-slate-600 hover:text-primary transition-colors duration-150 bg-transparent border-none cursor-pointer;
+}
+
+/* ══════════════════════════════════════════════
+   LANDING – Shared Sections
+══════════════════════════════════════════════ */
+
+@utility landing-section {
+	@apply py-20 sm:py-24;
+}
+
+@utility landing-section-alt {
+	@apply bg-slate-50/70;
+}
+
+@utility landing-section-container {
+	@apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+@utility landing-section-header {
+	@apply text-center mb-14 max-w-2xl mx-auto;
+}
+
+@utility landing-section-eyebrow {
+	@apply text-xs font-bold text-primary uppercase tracking-widest mb-3;
+}
+
+@utility landing-section-title {
+	@apply text-3xl sm:text-4xl font-bold text-slate-900 mb-4 leading-tight;
+}
+
+@utility landing-section-subtitle {
+	@apply text-base text-slate-500 leading-relaxed;
+}
+
+/* ══════════════════════════════════════════════
+   LANDING – Hero
+══════════════════════════════════════════════ */
+
+@utility landing-hero {
+	@apply relative pt-16 pb-20 sm:pt-24 sm:pb-28 overflow-hidden;
+}
+
+@utility landing-hero-bg {
+	@apply absolute inset-0 bg-gradient-to-br from-primary-light via-white to-blue-50 pointer-events-none;
+}
+
+@utility landing-hero-content {
+	@apply flex flex-col gap-6 max-w-xl;
+}
+
+@utility landing-hero-badge {
+	@apply inline-flex items-center gap-2 bg-primary-light border border-primary/20 text-primary text-xs font-semibold px-3 py-1.5 rounded-full w-fit;
+}
+
+@utility landing-hero-badge-dot {
+	@apply w-1.5 h-1.5 rounded-full bg-primary animate-pulse;
+}
+
+@utility landing-hero-title {
+	@apply text-4xl sm:text-5xl font-bold text-slate-900 leading-tight;
+}
+
+@utility landing-hero-title-highlight {
+	@apply text-primary;
+}
+
+@utility landing-hero-description {
+	@apply text-base sm:text-lg text-slate-600 leading-relaxed;
+}
+
+@utility landing-hero-actions {
+	@apply flex flex-wrap gap-3;
+}
+
+@utility landing-cta-btn-primary {
+	@apply px-6 py-3 text-sm font-semibold rounded-lg shadow-md hover:shadow-lg;
+}
+
+@utility landing-cta-btn-secondary {
+	@apply px-6 py-3 text-sm font-semibold rounded-lg;
+}
+
+@utility landing-hero-stats {
+	@apply flex items-center gap-4 pt-2 flex-wrap;
+}
+
+@utility landing-hero-stat {
+	@apply flex flex-col;
+}
+
+@utility landing-hero-stat-value {
+	@apply text-xl font-bold text-slate-900;
+}
+
+@utility landing-hero-stat-label {
+	@apply text-xs text-slate-500;
+}
+
+@utility landing-hero-stat-divider {
+	@apply w-px h-8 bg-slate-200;
+}
+
+@utility landing-hero-visual {
+	@apply hidden lg:flex items-center justify-center flex-1;
+}
+
+/* ══════════════════════════════════════════════
+   LANDING – Dashboard Mockup (Hero)
+══════════════════════════════════════════════ */
+
+@utility landing-dashboard-mockup {
+	@apply w-full max-w-md rounded-2xl bg-white border border-slate-200 shadow-2xl overflow-hidden;
+}
+
+@utility landing-mockup-header {
+	@apply flex items-center justify-between px-4 py-3 bg-slate-50 border-b border-slate-200;
+}
+
+@utility landing-mockup-dots {
+	@apply flex gap-1.5;
+}
+
+@utility landing-mockup-dot {
+	@apply w-2.5 h-2.5 rounded-full;
+}
+
+@utility landing-mockup-body {
+	@apply p-4 flex flex-col gap-4;
+}
+
+@utility landing-mockup-chart {
+	@apply flex items-end gap-2 h-28 bg-primary-light rounded-xl p-3;
+}
+
+@utility landing-mockup-bar {
+	@apply flex-1 bg-primary rounded-t-sm opacity-80 transition-all duration-300;
+}
+
+@utility landing-mockup-chat {
+	@apply flex flex-col gap-2;
+}
+
+@utility landing-mockup-msg {
+	@apply text-xs px-3 py-2 rounded-xl max-w-[85%] leading-relaxed;
+}
+
+@utility landing-mockup-msg-user {
+	@apply bg-slate-100 text-slate-700 self-end rounded-br-sm;
+}
+
+@utility landing-mockup-msg-ai {
+	@apply bg-primary text-white self-start rounded-bl-sm;
+}
+
+/* ══════════════════════════════════════════════
+   LANDING – Features
+══════════════════════════════════════════════ */
+
+@utility landing-features-grid {
+	@apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6;
+}
+
+@utility landing-feature-card {
+	@apply bg-white rounded-2xl p-6 border border-slate-100 shadow-sm hover:shadow-md hover:border-primary/20 transition-all duration-200;
+}
+
+@utility landing-feature-icon {
+	@apply flex items-center justify-center w-12 h-12 rounded-xl bg-primary-light mb-4;
+}
+
+/* ══════════════════════════════════════════════
+   LANDING – Hero two-column layout
+══════════════════════════════════════════════ */
+
+.landing-hero .landing-section-container {
+	@apply relative flex flex-col lg:flex-row gap-12 items-center;
+}
+
+/* ══════════════════════════════════════════════
+   LANDING – Pricing
+══════════════════════════════════════════════ */
+
+@utility landing-pricing-grid {
+	@apply grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch;
+}
+
+@utility landing-pricing-card {
+	@apply flex flex-col bg-white rounded-2xl p-7 border border-slate-200 shadow-sm relative transition-all duration-200;
+}
+
+@utility landing-pricing-card-recommended {
+	@apply border-primary shadow-lg shadow-primary/10 ring-2 ring-primary/20;
+}
+
+@utility landing-pricing-badge-wrap {
+	@apply absolute -top-3.5 left-1/2 -translate-x-1/2;
+}
+
+@utility landing-pricing-price {
+	@apply flex items-baseline gap-1 mb-6 mt-2;
+}
+
+@utility landing-pricing-amount {
+	@apply text-3xl font-bold text-slate-900;
+}
+
+@utility landing-pricing-unit {
+	@apply text-sm text-slate-500;
+}
+
+@utility landing-pricing-features {
+	@apply flex flex-col gap-3 mb-6 flex-1;
+}
+
+@utility landing-pricing-feature-item {
+	@apply flex items-start gap-2.5;
+}
+
+@utility landing-pricing-check {
+	@apply text-success shrink-0 mt-0.5 text-base;
+}
+
+/* ══════════════════════════════════════════════
+   LANDING – CTA
+══════════════════════════════════════════════ */
+
+@utility landing-cta-section {
+	@apply relative py-24 overflow-hidden;
+}
+
+@utility landing-cta-bg {
+	@apply absolute inset-0 bg-gradient-to-r from-primary to-primary-dark pointer-events-none;
+}
+
+@utility landing-cta-content {
+	@apply text-center max-w-2xl mx-auto;
+}
+
+@utility landing-cta-title {
+	@apply text-3xl sm:text-4xl font-bold text-white mb-4;
+}
+
+@utility landing-cta-description {
+	@apply text-base text-blue-100 mb-8 leading-relaxed;
+}
+
+@utility landing-cta-actions {
+	@apply flex flex-wrap items-center justify-center gap-4;
+}
+
+@utility landing-cta-btn-light {
+	@apply bg-white! text-primary! hover:bg-blue-50! border-white! px-6 py-3 text-sm font-semibold rounded-lg;
+}
+
+@utility landing-cta-btn-ghost {
+	@apply bg-transparent! text-white! hover:bg-white/10! border border-white/40! px-6 py-3 text-sm font-semibold rounded-lg;
+}
+
+/* ══════════════════════════════════════════════
+   LANDING – Footer
+══════════════════════════════════════════════ */
+
+@utility landing-footer {
+	@apply bg-slate-900 text-white py-14;
+}
+
+@utility landing-footer-grid {
+	@apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12;
+}
+
+@utility landing-footer-brand {
+	@apply col-span-1 sm:col-span-2 lg:col-span-1;
+}
+
+@utility landing-footer-heading {
+	@apply text-xs font-bold text-slate-400 uppercase tracking-widest mb-4;
+}
+
+@utility landing-footer-links {
+	@apply flex flex-col gap-2.5;
+}
+
+@utility landing-footer-link {
+	@apply text-sm text-slate-400 hover:text-white transition-colors duration-150;
+}
+
+@utility landing-footer-bottom {
+	@apply flex flex-col sm:flex-row justify-between items-center gap-3 pt-8 border-t border-slate-800;
+}

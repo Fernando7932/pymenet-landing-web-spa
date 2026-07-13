@@ -1,0 +1,46 @@
+@reference "tailwindcss";
+@reference "./theme.css";
+
+/* ── Navbar ─────────────────────────────────────────────────── */
+
+@utility navbar {
+	@apply fixed top-0 left-0 right-0 h-16 bg-white border-b-2 border-slate-200 z-50;
+}
+
+@utility navbar-inner {
+	@apply flex items-center justify-between h-full px-4 sm:px-6 lg:px-8;
+}
+
+@utility navbar-left {
+	@apply flex items-center gap-3;
+}
+
+@utility navbar-title {
+	@apply font-bold text-lg font-sans m-0;
+}
+
+@utility navbar-hamburger {
+	@apply flex items-center justify-center bg-transparent border border-slate-200 rounded-lg p-2 text-xl text-slate-700 cursor-pointer lg:hidden;
+
+	&:hover {
+		@apply bg-slate-100 text-slate-800;
+	}
+}
+
+/* ── Sidebar ───────────────────────────────────────────────── */
+
+@utility sidebar {
+	@apply fixed left-0 top-16 w-[220px] h-[calc(100vh-4rem)] flex flex-col bg-slate-50 border-r border-slate-200 py-4 px-3 z-40 max-lg:-translate-x-full max-lg:shadow-none;
+}
+
+@utility sidebar-open {
+	@apply max-lg:translate-x-0 max-lg:shadow-lg;
+}
+
+@utility sidebar-nav {
+	@apply flex flex-col gap-1.5;
+}
+
+@utility sidebar-overlay {
+	@apply hidden max-lg:block max-lg:fixed max-lg:top-16 max-lg:inset-x-0 max-lg:bottom-0 max-lg:bg-black/35 max-lg:z-[35];
+}
