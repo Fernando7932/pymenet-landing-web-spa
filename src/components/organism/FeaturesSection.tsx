@@ -1,4 +1,9 @@
-import { HiOutlineChartBar, HiOutlineChatAlt2, HiOutlineDocumentText, HiOutlineShieldCheck } from 'react-icons/hi';
+import {
+	HiOutlineChartBar,
+	HiOutlineChatAlt2,
+	HiOutlineDocumentText,
+	HiOutlineShieldCheck,
+} from 'react-icons/hi';
 
 import { FeatureCard } from '@/components/molecules/FeatureCard';
 
@@ -31,7 +36,10 @@ const FEATURES = [
 
 export function FeaturesSection() {
 	return (
-		<section id="caracteristicas" className="landing-section landing-section-alt">
+		<section
+			id="caracteristicas"
+			className="landing-section landing-section-alt"
+		>
 			<div className="landing-section-container">
 				<div className="landing-section-header">
 					<p className="landing-section-eyebrow">Por qué elegirnos</p>
@@ -39,8 +47,8 @@ export function FeaturesSection() {
 						Todo lo que necesita tu pyme para analizar datos con IA
 					</h2>
 					<p className="landing-section-subtitle">
-						Desde la importación hasta el análisis conversacional, PymeNet AI automatiza
-						cada paso del flujo de inteligencia de negocio.
+						Desde la importación hasta el análisis conversacional, PymeNet AI
+						automatiza cada paso del flujo de inteligencia de negocio.
 					</p>
 				</div>
 

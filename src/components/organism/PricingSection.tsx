@@ -31,10 +31,12 @@ export function PricingSection() {
 			<div className="landing-section-container">
 				<div className="landing-section-header">
 					<p className="landing-section-eyebrow">Planes y precios</p>
-					<h2 className="landing-section-title">Elige el plan ideal para tu negocio</h2>
+					<h2 className="landing-section-title">
+						Elige el plan ideal para tu negocio
+					</h2>
 					<p className="landing-section-subtitle">
-						Sin contratos a largo plazo. Cancela cuando quieras. Todos los planes
-						incluyen soporte por correo.
+						Sin contratos a largo plazo. Cancela cuando quieras. Todos los
+						planes incluyen soporte por correo.
 					</p>
 				</div>
 
