@@ -6,7 +6,11 @@ interface BadgeProps {
 	className?: string;
 }
 
-export function Badge({ children, variant = 'primary', className = '' }: BadgeProps) {
+export function Badge({
+	children,
+	variant = 'primary',
+	className = '',
+}: BadgeProps) {
 	const variants = {
 		primary: 'bg-primary-light text-primary border border-primary/20',
 		success: 'bg-green-50 text-success border border-green-200',

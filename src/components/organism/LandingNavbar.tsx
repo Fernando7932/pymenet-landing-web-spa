@@ -1,8 +1,8 @@
+import { GenericButton } from '@/components/atoms/GenericButton';
 import { PLATFORM_URL } from '@/config';
 
-import { GenericButton } from '@/components/atoms/GenericButton';
-
-const goToPlatform = () => window.open(PLATFORM_URL, '_blank', 'noopener,noreferrer');
+const goToPlatform = () =>
+	window.open(PLATFORM_URL, '_blank', 'noopener,noreferrer');
 
 export function LandingNavbar() {
 	const scrollTo = (id: string) => {

@@ -14,8 +14,8 @@ export function LandingFooter() {
 							<span className="navbar-title text-primary">PymeNet AI</span>
 						</div>
 						<p className="text-body-muted text-xs leading-relaxed">
-							Plataforma de inteligencia de negocio con IA para pequeñas y medianas
-							empresas. Convierte tus datos en decisiones en minutos.
+							Plataforma de inteligencia de negocio con IA para pequeñas y
+							medianas empresas. Convierte tus datos en decisiones en minutos.
 						</p>
 					</div>
 
@@ -90,7 +90,9 @@ export function LandingFooter() {
 					<p className="text-caption-muted">
 						© {currentYear} PymeNet AI. Todos los derechos reservados.
 					</p>
-					<p className="text-caption-muted">Hecho con ♥ para las pymes peruanas</p>
+					<p className="text-caption-muted">
+						Hecho con ♥ para las pymes peruanas
+					</p>
 				</div>
 			</div>
 		</footer>

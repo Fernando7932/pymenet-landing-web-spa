@@ -1,8 +1,8 @@
+import { GenericButton } from '@/components/atoms/GenericButton';
 import { PLATFORM_URL } from '@/config';
 
-import { GenericButton } from '@/components/atoms/GenericButton';
-
-const goToPlatform = () => window.open(PLATFORM_URL, '_blank', 'noopener,noreferrer');
+const goToPlatform = () =>
+	window.open(PLATFORM_URL, '_blank', 'noopener,noreferrer');
 
 export function HeroSection() {
 	const scrollTo = (id: string) => {
@@ -21,14 +21,17 @@ export function HeroSection() {
 
 					<h1 className="landing-hero-title">
 						Convierte tus datos en{' '}
-						<span className="landing-hero-title-highlight">decisiones inteligentes</span>{' '}
+						<span className="landing-hero-title-highlight">
+							decisiones inteligentes
+						</span>{' '}
 						con IA
 					</h1>
 
 					<p className="landing-hero-description">
-						PymeNet AI transforma tus archivos CSV y Excel en dashboards automáticos y
-						análisis conversacionales. Pregunta en lenguaje natural y obtén respuestas
-						basadas en tus propios datos, en segundos.
+						PymeNet AI transforma tus archivos CSV y Excel en dashboards
+						automáticos y análisis conversacionales. Pregunta en lenguaje
+						natural y obtén respuestas basadas en tus propios datos, en
+						segundos.
 					</p>
 
 					<div className="landing-hero-actions">
@@ -56,12 +59,16 @@ export function HeroSection() {
 						<div className="landing-hero-stat-divider" aria-hidden="true" />
 						<div className="landing-hero-stat">
 							<span className="landing-hero-stat-value">99.9%</span>
-							<span className="landing-hero-stat-label">Uptime garantizado</span>
+							<span className="landing-hero-stat-label">
+								Uptime garantizado
+							</span>
 						</div>
 						<div className="landing-hero-stat-divider" aria-hidden="true" />
 						<div className="landing-hero-stat">
 							<span className="landing-hero-stat-value">{'< 2s'}</span>
-							<span className="landing-hero-stat-label">Tiempo de respuesta IA</span>
+							<span className="landing-hero-stat-label">
+								Tiempo de respuesta IA
+							</span>
 						</div>
 					</div>
 				</div>
@@ -74,7 +81,9 @@ export function HeroSection() {
 								<span className="landing-mockup-dot bg-amber-400" />
 								<span className="landing-mockup-dot bg-green-400" />
 							</div>
-							<span className="text-xs text-slate-400 font-mono">dashboard.pymenet.ai</span>
+							<span className="text-xs text-slate-400 font-mono">
+								dashboard.pymenet.ai
+							</span>
 						</div>
 						<div className="landing-mockup-body">
 							<div className="landing-mockup-chart">

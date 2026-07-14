@@ -1,11 +1,13 @@
-import type { ReactNode } from 'react';
 import { HiCheck } from 'react-icons/hi';
 
-import { PLATFORM_URL } from '@/config';
+import type { ReactNode } from 'react';
+
 import { Badge } from '@/components/atoms/Badge';
 import { GenericButton } from '@/components/atoms/GenericButton';
+import { PLATFORM_URL } from '@/config';
 
-const goToPlatform = () => window.open(PLATFORM_URL, '_blank', 'noopener,noreferrer');
+const goToPlatform = () =>
+	window.open(PLATFORM_URL, '_blank', 'noopener,noreferrer');
 
 interface PricingCardProps {
 	name: string;
@@ -31,7 +33,9 @@ export function PricingCard({
 	children,
 }: PricingCardProps) {
 	return (
-		<div className={`landing-pricing-card ${recommended ? 'landing-pricing-card-recommended' : ''}`}>
+		<div
+			className={`landing-pricing-card ${recommended ? 'landing-pricing-card-recommended' : ''}`}
+		>
 			{recommended && (
 				<div className="landing-pricing-badge-wrap">
 					<Badge variant="recommended">{badge ?? 'Recomendado'}</Badge>
@@ -40,7 +44,9 @@ export function PricingCard({
 
 			<div className="mb-4">
 				<h3 className="text-h2 mb-1">{name}</h3>
-				{description && <p className="text-body-muted text-xs">{description}</p>}
+				{description && (
+					<p className="text-body-muted text-xs">{description}</p>
+				)}
 			</div>
 
 			<div className="landing-pricing-price">
